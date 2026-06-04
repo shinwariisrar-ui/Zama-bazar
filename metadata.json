@@ -1,0 +1,6 @@
+{
+  "name": "Zama Bazar",
+  "description": "Professional, scalable, production-ready marketplace and services platform with escrow, multi-role dashboards, smart requests, and AI monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
